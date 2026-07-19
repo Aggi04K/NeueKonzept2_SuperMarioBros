@@ -1,0 +1,9 @@
+gym-super-mario-bros==7.4.0
+gym==0.26.2
+gymnasium>=0.26
+torch
+torchvision
+numpy<2.0
+opencv-python-headless
+matplotlib
+pygame

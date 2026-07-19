@@ -1,0 +1,26 @@
+# Virtual Environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Trainings-Outputs
+checkpoints/
+*.pt
+*.pth
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+runs/
+
+# eigene dateien
+test_setup.py
+todos.md
